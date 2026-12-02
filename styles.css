@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+nav {
+    background: #1e3a8a;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+main {
+    padding: 70px 20px;
+}
+
+.button, button {
+    background: #1e3a8a;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+input, textarea {
+    display: block;
+    width: 80%;
+    max-width: 350px;
+    padding: 12px;
+    margin: 15px auto;
+}
+
+footer {
+    background: #1e3a8a;
+    color: white;
+    padding: 15px;
+}
